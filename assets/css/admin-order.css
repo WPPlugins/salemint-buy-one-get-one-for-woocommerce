@@ -1,0 +1,23 @@
+/* Free BOGO line on the admin order screen. */
+.salemint-bogo-order-item {
+	margin-top: 0.5em;
+}
+
+.salemint-bogo-order-item__badge {
+	display: inline-block;
+	padding: 0 0.75em;
+	border-radius: 4px;
+	background: #c6e1c6;
+	color: #2c4700;
+	line-height: 2em;
+	white-space: nowrap;
+}
+
+.salemint-bogo-order-item__original {
+	margin-left: 0.5em;
+	color: #646970;
+}
+
+.salemint-bogo-refund-warning .notice {
+	margin: 0;
+}

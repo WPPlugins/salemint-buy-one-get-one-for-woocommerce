@@ -1,0 +1,7 @@
+/*
+ * Products list "BOGO" column. WooCommerce gives the table a fixed layout
+ * and widths to its own columns, so a column without one gets no space.
+ */
+table.wp-list-table .column-salemint_bogo {
+	width: 11ch;
+}

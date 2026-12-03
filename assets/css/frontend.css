@@ -1,0 +1,24 @@
+/* BOGO offer message on the single product page. */
+.salemint-bogo-offer-message {
+	margin: 0 0 1em;
+}
+
+.salemint-bogo-offer-message p {
+	margin: 0;
+	font-weight: 600;
+}
+
+.salemint-bogo-offer-message--badge {
+	display: inline-block;
+	padding: 0.5em 1em;
+	border: 1px solid #e0a800;
+	border-radius: 4px;
+	background: #fff8e1;
+	color: #3d2e00;
+}
+
+.salemint-bogo-offer-message--minimal p {
+	font-size: 0.875em;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
